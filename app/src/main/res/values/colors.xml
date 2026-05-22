@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="dashboard_purple">#6200EE</color>
+    <color name="dashboard_red">#B00020</color>
+    <color name="profile_bg">#F3E5F5</color>
+    <color name="session_bg">#E3F2FD</color>
+    <color name="course_item_bg">#E1F5FE</color>
+    <color name="status_green">#2E7D32</color>
+</resources>

@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">AttendanceApp</string>
+    <string name="login_title">Login</string>
+    <string name="username_hint">Username</string>
+    <string name="first_name_hint">First Name</string>
+    <string name="last_name_hint">Last Name</string>
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="remember_me">Remember Me</string>
+    <string name="password_hint">Password</string>
+    <string name="login_button">Login</string>
+    <string name="register_title">Create Account</string>
+    <string name="email_hint">Email</string>
+    <string name="confirm_password_hint">Confirm Password</string>
+    <string name="register_button">Register</string>
+    <string name="back_to_login">Already have an account? Login</string>
+    <string name="no_account">Don\'t have an account? Register</string>
+    <string name="logo_desc">App Logo</string>
+    <string name="role_hint">Select Role</string>
+    <string-array name="roles_array">
+        <item>Student</item>
+        <item>Lecturer</item>
+        <item>Admin</item>
+    </string-array>
+    <string name="student_dashboard_title">Student Dashboard</string>
+    <string name="lecturer_dashboard_title">Lecturer Dashboard</string>
+    <string name="admin_dashboard_title">Admin Dashboard</string>
+</resources>
